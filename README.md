@@ -1,4 +1,4 @@
-![evercold explorer](images/screenshot.png)
+![evercold explorer](images/explorer-img.png)
 
 I used Cheat Engine 7.6 for this, ymmv if you use a diff version
 
