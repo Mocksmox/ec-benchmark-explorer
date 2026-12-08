@@ -1,4 +1,6 @@
-![evercold explorer](images/explorer-img.png)
+<p align="center">
+  <img src="images/screenshot.png" alt="Alt text description" width="500">
+</p>
 
 I used Cheat Engine 7.6 for this, ymmv if you use a diff version
 
