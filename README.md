@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/explorer-img.png" alt="Alt text description" width="300">
+  <img src="images/explorer-img.png" alt="Alt text description" width="500">
 </p>
 
 I used Cheat Engine 7.6 for this, ymmv if you use a diff version
