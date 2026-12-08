@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="images/explorer-img.png" alt="Alt text description" width="500">
+  <img src="images/explorer-img.png" width="32%" />
+  <img src="images/001.png" width="32%" />
+  <img src="images/002.png" width="32%" />
 </p>
+
 
 I used Cheat Engine 7.6 for this, ymmv if you use a diff version
 
